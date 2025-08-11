@@ -2,19 +2,6 @@
 
 A TypeScript Express.js application demonstrating CRUD (Create, Read, Update, Delete) operations using TypeORM with MongoDB.
 
-## 📋 Table of Contents
-
-- [Overview](#overview)
-- [Technologies Used](#technologies-used)
-- [Project Structure](#project-structure)
-- [Setup and Installation](#setup-and-installation)
-- [Database Configuration](#database-configuration)
-- [Entity Definition](#entity-definition)
-- [CRUD Operations](#crud-operations)
-- [API Endpoints](#api-endpoints)
-- [Usage Examples](#usage-examples)
-- [Scripts](#scripts)
-
 ## 🔍 Overview
 
 This project demonstrates how to implement CRUD operations using TypeORM with MongoDB in a TypeScript Express.js application. It includes a complete setup for managing blog posts with create, read, update, and delete functionality.
