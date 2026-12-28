@@ -1,12 +1,12 @@
-# CRUD Operations with TypeORM and MongoDB
+<p align="center"><img src="./.github/assets/header.svg" width="100%" alt="TypeORM with MongoDB. A minimal TypeScript API that shows create, read, update and delete through TypeORM."/></p>
 
 A TypeScript Express.js application demonstrating CRUD (Create, Read, Update, Delete) operations using TypeORM with MongoDB.
 
-## 🔍 Overview
+## <img src="./.github/assets/icon-overview.svg" width="30" align="top" alt=""/> Overview
 
 This project demonstrates how to implement CRUD operations using TypeORM with MongoDB in a TypeScript Express.js application. It includes a complete setup for managing blog posts with create, read, update, and delete functionality.
 
-## 🛠 Technologies Used
+## <img src="./.github/assets/icon-tech.svg" width="30" align="top" alt=""/> Technologies Used
 
 - **TypeScript** - Type-safe JavaScript
 - **Express.js** - Web framework for Node.js
@@ -14,7 +14,7 @@ This project demonstrates how to implement CRUD operations using TypeORM with Mo
 - **MongoDB** - NoSQL database
 - **Node.js** - JavaScript runtime environment
 
-## 📁 Project Structure
+## <img src="./.github/assets/icon-structure.svg" width="30" align="top" alt=""/> Project Structure
 
 ```
 src/
@@ -29,7 +29,7 @@ src/
 └── index.ts                # Application entry point
 ```
 
-## ⚙️ Setup and Installation
+## <img src="./.github/assets/icon-install.svg" width="30" align="top" alt=""/> Setup and Installation
 
 1. **Clone the repository**
    ```bash
@@ -58,4 +58,3 @@ src/
    npm run build
    npm start
    ```
-
